@@ -193,9 +193,9 @@
     "slug": "digi-bern",
     "status": "up",
     "uptime": "99.63%",
-    "uptimeDay": "99.81%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.93%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.94%",
     "uptimeYear": "99.63%",
     "time": 1329,
     "timeDay": 959,
@@ -230,8 +230,7 @@
       "2026-08-08": 17,
       "2026-08-26": 19,
       "2026-09-18": 17,
-      "2026-11-11": 27,
-      "2026-11-28": 3
+      "2026-11-11": 27
     }
   },
   {
@@ -437,11 +436,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/publicationlist.ub.unibe.ch.ico",
     "slug": "zms-publication-list",
     "status": "up",
-    "uptime": "99.76%",
+    "uptime": "99.77%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.76%",
+    "uptimeYear": "99.77%",
     "time": 1225,
     "timeDay": 1074,
     "timeWeek": 1200,
