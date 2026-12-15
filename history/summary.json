@@ -40,10 +40,10 @@
     "url": "https://berner-ortsgeschichten.ub.unibe.ch/",
     "icon": "https://icons.duckduckgo.com/ip3/berner-ortsgeschichten.ub.unibe.ch.ico",
     "slug": "berner-ortsgeschichten",
-    "status": "up",
+    "status": "down",
     "uptime": "99.23%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.84%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "99.83%",
     "uptimeMonth": "99.96%",
     "uptimeYear": "99.23%",
     "time": 1383,
@@ -65,7 +65,8 @@
       "2026-10-02": 416,
       "2026-10-01": 37,
       "2026-10-13": 23,
-      "2026-12-13": 16
+      "2026-12-13": 16,
+      "2026-12-15": 1
     }
   },
   {
@@ -73,10 +74,10 @@
     "url": "https://bernhist.ch/",
     "icon": "https://icons.duckduckgo.com/ip3/bernhist.ch.ico",
     "slug": "bernhist",
-    "status": "up",
+    "status": "down",
     "uptime": "99.75%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.79%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.78%",
     "uptimeMonth": "99.95%",
     "uptimeYear": "99.75%",
     "time": 752,
@@ -95,7 +96,8 @@
       "2026-08-31": 31,
       "2026-10-02": 416,
       "2026-10-01": 32,
-      "2026-12-10": 21
+      "2026-12-10": 21,
+      "2026-12-15": 1
     }
   },
   {
@@ -269,10 +271,10 @@
     "url": "https://literapedia-bern.ch/",
     "icon": "https://icons.duckduckgo.com/ip3/literapedia-bern.ch.ico",
     "slug": "literapedia-bern",
-    "status": "up",
+    "status": "down",
     "uptime": "99.62%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.62%",
     "time": 1566,
@@ -291,7 +293,8 @@
       "2026-08-25": 57,
       "2026-09-04": 157,
       "2026-10-02": 416,
-      "2026-10-01": 12
+      "2026-10-01": 12,
+      "2026-12-15": 1
     }
   },
   {
@@ -415,10 +418,10 @@
     "url": "https://urn.ub.unibe.ch/",
     "icon": "https://icons.duckduckgo.com/ip3/urn.ub.unibe.ch.ico",
     "slug": "urn-resolver",
-    "status": "up",
+    "status": "down",
     "uptime": "99.82%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.82%",
     "time": 691,
@@ -431,7 +434,8 @@
       "2026-04-29": 53,
       "2026-07-20": 23,
       "2026-07-21": 123,
-      "2026-10-02": 402
+      "2026-10-02": 402,
+      "2026-12-15": 1
     }
   },
   {
