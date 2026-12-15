@@ -194,17 +194,17 @@
     "url": "https://digibern.ch/",
     "icon": "https://icons.duckduckgo.com/ip3/digibern.ch.ico",
     "slug": "digi-bern",
-    "status": "down",
+    "status": "up",
     "uptime": "99.65%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "98.47%",
+    "uptimeWeek": "99.78%",
+    "uptimeMonth": "99.95%",
     "uptimeYear": "99.65%",
-    "time": 1413,
-    "timeDay": 15763,
-    "timeWeek": 4714,
-    "timeMonth": 1969,
-    "timeYear": 1413,
+    "time": 1412,
+    "timeDay": 10846,
+    "timeWeek": 4303,
+    "timeMonth": 1940,
+    "timeYear": 1412,
     "dailyMinutesDown": {
       "2026-04-11": 29,
       "2026-04-15": 27,
@@ -234,7 +234,7 @@
       "2026-08-26": 19,
       "2026-09-18": 17,
       "2026-11-11": 27,
-      "2026-12-15": 1
+      "2026-12-15": 22
     }
   },
   {
