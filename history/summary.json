@@ -207,7 +207,7 @@
     "time": 1394,
     "timeDay": 1034,
     "timeWeek": 1027,
-    "timeMonth": 1925,
+    "timeMonth": 1954,
     "timeYear": 1394,
     "dailyMinutesDown": {
       "2026-04-11": 29,
@@ -246,17 +246,17 @@
     "url": "https://iiif.ub.unibe.ch/",
     "icon": "https://icons.duckduckgo.com/ip3/iiif.ub.unibe.ch.ico",
     "slug": "iiif-server",
-    "status": "down",
+    "status": "up",
     "uptime": "99.73%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "98.78%",
+    "uptimeWeek": "99.83%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "99.73%",
-    "time": 2954,
-    "timeDay": 13355,
-    "timeWeek": 4144,
-    "timeMonth": 1781,
-    "timeYear": 2954,
+    "time": 3075,
+    "timeDay": 21844,
+    "timeWeek": 7997,
+    "timeMonth": 2938,
+    "timeYear": 3075,
     "dailyMinutesDown": {
       "2026-05-09": 63,
       "2026-06-26": 42,
@@ -266,7 +266,7 @@
       "2026-11-07": 18,
       "2026-11-15": 25,
       "2026-11-16": 61,
-      "2026-12-28": 0
+      "2026-12-28": 18
     }
   },
   {
