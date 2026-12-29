@@ -246,17 +246,17 @@
     "url": "https://iiif.ub.unibe.ch/",
     "icon": "https://icons.duckduckgo.com/ip3/iiif.ub.unibe.ch.ico",
     "slug": "iiif-server",
-    "status": "down",
+    "status": "up",
     "uptime": "99.72%",
-    "uptimeDay": "97.23%",
-    "uptimeWeek": "99.60%",
-    "uptimeMonth": "99.91%",
+    "uptimeDay": "96.34%",
+    "uptimeWeek": "99.48%",
+    "uptimeMonth": "99.88%",
     "uptimeYear": "99.72%",
-    "time": 3186,
-    "timeDay": 25378,
-    "timeWeek": 10795,
-    "timeMonth": 3939,
-    "timeYear": 3186,
+    "time": 3223,
+    "timeDay": 23156,
+    "timeWeek": 11111,
+    "timeMonth": 4243,
+    "timeYear": 3223,
     "dailyMinutesDown": {
       "2026-05-09": 63,
       "2026-06-26": 42,
@@ -267,7 +267,7 @@
       "2026-11-15": 25,
       "2026-11-16": 61,
       "2026-12-28": 18,
-      "2026-12-29": 23
+      "2026-12-29": 35
     }
   },
   {
